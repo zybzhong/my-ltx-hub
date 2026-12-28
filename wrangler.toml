@@ -1,11 +1,8 @@
-﻿name = "jasna-ltx"
-compatibility_date = "2026-11-20"
-pages_build_output_dir = "."
+﻿name = "my-ltx-hub" # 你的项目名
+compatibility_date = "2026-12-29" # 可以是今天的日期
 
-# 新增，让 wrangler deploy 能够找到静态资源
 [assets]
-directory = "."
-not_found_handling = "404-page"
+directory = "." # 如果你的静态文件在根目录；如果在 dist，改为 "./dist"
 
 [[kv_namespaces]]
 binding = "LTX_KV"
