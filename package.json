@@ -3,7 +3,7 @@
   "private": true,
   "description": "Jasna-LTX static site + Pages Functions API",
   "scripts": {
-    "deploy": "npx wrangler deploy"
+    "deploy": "npx wrangler pages deploy ."
   },
   "devDependencies": {
     "wrangler": "^4.165.0"
