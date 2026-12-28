@@ -1,8 +1,6 @@
 ﻿name = "my-ltx-hub"
 pages_build_output_dir = "."
 
-[assets]
-directory = "." # 如果你的静态文件在根目录；如果在 dist，改为 "./dist"
 
 [[kv_namespaces]]
 binding = "LTX_KV"
